@@ -1,1 +1,4 @@
-<Solution />
+<Solution>
+  <Project Path="ClassLibrary_Laboratorna1.common/ClassLibrary_Laboratorna1.common.csproj" Id="3a9e945e-1427-4967-9e4f-1d51f1be3d2b" />
+  <Project Path="ConsoleApp_Laboratorna1.Console/ConsoleApp_Laboratorna1.Console.csproj" Id="62b2e16f-23aa-498a-8de6-273a0b426bbe" />
+</Solution>

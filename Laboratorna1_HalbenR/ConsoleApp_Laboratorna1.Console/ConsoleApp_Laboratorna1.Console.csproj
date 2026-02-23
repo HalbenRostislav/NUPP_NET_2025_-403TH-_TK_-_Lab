@@ -7,4 +7,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\ClassLibrary_Laboratorna1.common\ClassLibrary_Laboratorna1.common.csproj" />
+  </ItemGroup>
+
 </Project>
